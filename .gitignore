@@ -1,7 +1,6 @@
 .idea
 node_modules
 _includes/@psu-online-education
-*.md
 *.gem
 .bundle
 .jekyll-cache
